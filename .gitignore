@@ -1,0 +1,84 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+build/
+dist/
+.Python
+
+# =========================
+# Entornos virtuales
+# =========================
+.env
+.env.*
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Testing / cobertura
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# =========================
+# Visual Studio Code
+# =========================
+.vscode/
+
+# =========================
+# PyCharm / JetBrains
+# =========================
+.idea/
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# Windows
+# =========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Modelos entrenados
+# =========================
+models/*.pkl
+models/*.joblib
+
+# =========================
+# Datos (crudos y procesados)
+# =========================
+data/raw/*.csv
+data/raw/*.xlsx
+data/processed/*.csv
+
+# Mantener estructura de carpetas versionada
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!images/.gitkeep
+!models/.gitkeep
