@@ -1,14 +1,45 @@
 # Trabajo Práctico 2 — Machine Learning: Bank Marketing
 
+## Integrantes
+
+- Ana Duarte
+- Steven Ayala
+- Juan Ibarra
+- Junior Lugo
+
+## Información académica
+
+- **Materia:** Nuevas Tecnologías II
+- **Docente:** Andrea Aguilera
+- **Universidad:** Universidad Comunera
+- **Carrera:** Análisis de Sistemas
+- **Fecha de entrega:** 21 de julio de 2026
+
 ## Descripción general
 
-Este repositorio contiene el desarrollo del Trabajo Práctico 2 de la materia Machine Learning. Se trata de un proyecto introductorio de clasificación supervisada, construido con Python, Pandas, Matplotlib, Seaborn y Scikit-learn, sobre el conocido **Bank Marketing Dataset**.
+Este repositorio contiene el desarrollo del Trabajo Práctico 2 de la materia Nuevas Tecnologías enfocado en Machine Learning. Se trata de un proyecto introductorio de clasificación supervisada, construido con Python, Pandas, Matplotlib, Seaborn y Scikit-learn, sobre el conocido **Bank Marketing Dataset**.
 
 El proyecto está pensado para ser ejecutado principalmente en **Google Colab**, pero también puede ejecutarse localmente mediante un entorno virtual de Python.
 
 ## Objetivo del análisis
 
 Construir un modelo de Machine Learning que permita predecir si un cliente aceptará o no una campaña de depósito bancario, a partir de sus datos personales, financieros y de contacto.
+
+## Flujo de Machine Learning aplicado
+
+El proyecto sigue el flujo clásico de un problema de Machine Learning:
+
+1. Comprensión del problema.
+2. Obtención del dataset.
+3. Exploración de los datos (EDA).
+4. Preparación y limpieza.
+5. Selección del algoritmo.
+6. Entrenamiento.
+7. Evaluación.
+8. Interpretación de resultados.
+9. Conclusiones.
+
+Este flujo permite desarrollar un modelo reproducible siguiendo buenas prácticas en Ciencia de Datos.
 
 ## Pregunta de investigación
 
@@ -199,16 +230,3 @@ Este proyecto utiliza datos personales, financieros y de contacto de clientes. S
 ## Nota sobre el uso de herramientas de inteligencia artificial
 
 Este trabajo fue preparado con ayuda de herramientas de inteligencia artificial para organizar ideas, revisar código y mejorar la redacción. El análisis, la interpretación de resultados y la validación del contenido fueron realizados por los integrantes del grupo.
-
-## Integrantes
-
-- [Nombre y Apellido — Legajo]
-- [Nombre y Apellido — Legajo]
-- [Nombre y Apellido — Legajo]
-
-## Información académica
-
-- **Materia:** [Nombre de la materia]
-- **Docente:** [Nombre del docente]
-- **Universidad:** [Nombre de la universidad]
-- **Fecha de entrega:** [Fecha de entrega]
