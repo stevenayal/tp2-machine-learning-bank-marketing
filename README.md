@@ -1,8 +1,23 @@
 # Trabajo Práctico 2 — Machine Learning: Bank Marketing
 
+## Integrantes
+
+- Ana Duarte
+- Steven Ayala
+- Juan Ibarra
+- Junior Lugo
+
+## Información académica
+
+- **Materia:** Nuevas Tecnologías II
+- **Docente:** Andrea Aguilera
+- **Universidad:** Universidad Comunera
+- **Carrera:** Análisis de Sistemas
+- **Fecha de entrega:** 21 de julio de 2026
+
 ## Descripción general
 
-Este repositorio contiene el desarrollo del Trabajo Práctico 2 de la materia Machine Learning. Se trata de un proyecto introductorio de clasificación supervisada, construido con Python, Pandas, Matplotlib, Seaborn y Scikit-learn, sobre el conocido **Bank Marketing Dataset**.
+Este repositorio contiene el desarrollo del Trabajo Práctico 2 de la materia Nuevas Tecnologías enfocado en Machine Learning. Se trata de un proyecto introductorio de clasificación supervisada, construido con Python, Pandas, Matplotlib, Seaborn y Scikit-learn, sobre el conocido **Bank Marketing Dataset**.
 
 El proyecto está pensado para ser ejecutado principalmente en **Google Colab**, pero también puede ejecutarse localmente mediante un entorno virtual de Python.
 
@@ -199,16 +214,3 @@ Este proyecto utiliza datos personales, financieros y de contacto de clientes. S
 ## Nota sobre el uso de herramientas de inteligencia artificial
 
 Este trabajo fue preparado con ayuda de herramientas de inteligencia artificial para organizar ideas, revisar código y mejorar la redacción. El análisis, la interpretación de resultados y la validación del contenido fueron realizados por los integrantes del grupo.
-
-## Integrantes
-
-- [Nombre y Apellido — Legajo]
-- [Nombre y Apellido — Legajo]
-- [Nombre y Apellido — Legajo]
-
-## Información académica
-
-- **Materia:** [Nombre de la materia]
-- **Docente:** [Nombre del docente]
-- **Universidad:** [Nombre de la universidad]
-- **Fecha de entrega:** [Fecha de entrega]
