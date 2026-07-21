@@ -25,6 +25,22 @@ El proyecto está pensado para ser ejecutado principalmente en **Google Colab**,
 
 Construir un modelo de Machine Learning que permita predecir si un cliente aceptará o no una campaña de depósito bancario, a partir de sus datos personales, financieros y de contacto.
 
+## Flujo de Machine Learning aplicado
+
+El proyecto sigue el flujo clásico de un problema de Machine Learning:
+
+1. Comprensión del problema.
+2. Obtención del dataset.
+3. Exploración de los datos (EDA).
+4. Preparación y limpieza.
+5. Selección del algoritmo.
+6. Entrenamiento.
+7. Evaluación.
+8. Interpretación de resultados.
+9. Conclusiones.
+
+Este flujo permite desarrollar un modelo reproducible siguiendo buenas prácticas en Ciencia de Datos.
+
 ## Pregunta de investigación
 
 > ¿Es posible predecir, utilizando datos personales, financieros y de contacto, si un cliente aceptará una campaña de depósito bancario?
